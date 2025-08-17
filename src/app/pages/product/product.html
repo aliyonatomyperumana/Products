@@ -1,0 +1,14 @@
+<br>
+<h2 style="text-align: center;">Stunning Products</h2>
+<br>
+<div class="container">
+    <div class="row" >
+         @for(item of items; track item.id)
+       {
+            <div class="col">
+                <app-card [card]="item"></app-card>
+            </div>
+        }
+    </div>
+    </div>
+
